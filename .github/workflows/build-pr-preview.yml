@@ -46,7 +46,7 @@ jobs:
           QUARKUS_ROQ_GENERATOR_BATCH: true
 
       - name: Upload generated site
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: pr-preview-site
           path: target/roq
