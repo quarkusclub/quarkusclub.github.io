@@ -17,8 +17,8 @@ tagging: posts
         </div>
 
         <p class="text-lg text-text-secondary">
-            {#if paginator??}
-            {paginator.total} {#if paginator.total == 1}post{#else}posts{/if} tagged with this topic
+            {#if page.paginator??}
+            {page.paginator.collectionSize} {#if page.paginator.collectionSize == 1}post{#else}posts{/if} tagged with this topic
             {/if}
         </p>
     </div>
@@ -29,7 +29,7 @@ tagging: posts
         {/for}
     </div>
 
-    {#if paginator??}
+    {#if page.paginator??}
     <div class="mb-12">
         {#include partials/pagination /}
     </div>
